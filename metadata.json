@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Spazio — Progettazione Interni Luce e Colore",
+  "description": "Studio interattivo di progettazione d'interni su base fotografica e artistica con stili moderni, sovrapposizione di elementi decorativi in prospettiva, gestione della luminosità e palette cromatica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
